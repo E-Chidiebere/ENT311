@@ -1,0 +1,12 @@
+body {
+    text-align: left;
+    background-color: beige;
+}
+form {
+    text-align: left;
+    background-color: beige;
+}
+div {
+    display: flex;
+    justify-content: center;
+}
